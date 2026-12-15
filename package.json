@@ -1,6 +1,6 @@
 {
   "name": "electron-quasar-file-explorer-v2",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "private": true,
   "description": "Explore your file system",
   "author": "Jeff Galbraith <galbraith64@gmail.com>",
@@ -28,26 +28,26 @@
   "dependencies": {
     "@quasar/extras": "2.1.0",
     "pretty-bytes": "^7.2.0",
-    "quasar": "2.34.0",
-    "vue": "3.5.43",
-    "vue-router": "5.3.1"
+    "quasar": "2.36.0",
+    "vue": "3.5.47",
+    "vue-router": "5.7.1"
   },
   "devDependencies": {
-    "@quasar/app-vite": "3.10.1",
-    "@types/node": "^26.6.3",
-    "autoprefixer": "^10.6.1",
-    "npm-check-updates": "^23.1.0",
-    "oxfmt": "^0.71.0",
-    "oxlint": "^1.86.0",
+    "@quasar/app-vite": "3.10.4",
+    "@types/node": "^26.6.12",
+    "autoprefixer": "^10.7.1",
+    "npm-check-updates": "^23.1.1",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "~6.0.3",
-    "vite-plugin-checker": "^0.14.5",
-    "vue-tsc": "^3.3.11"
+    "vite-plugin-checker": "^1.1.0",
+    "vue-tsc": "^3.4.1"
   },
   "engines": {
-    "node": ">=24.14.1",
+    "node": "^24.15.0 || >=26.0.0",
     "pnpm": ">=11.5.0"
   },
-  "packageManager": "pnpm@12.8.1",
+  "packageManager": "pnpm@12.29.0",
   "desktopName": "electron-quasar-file-explorer-v2",
   "productName": "File Explorer"
 }

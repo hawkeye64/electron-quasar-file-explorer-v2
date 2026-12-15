@@ -16,15 +16,15 @@ This is a rudimentary File Explorer that works for Windows, Mac and Linux system
 
 ## Current Stack
 
-- App version `3.2.0`
-- Quasar `2.34.0`
-- `@quasar/app-vite` `3.10.1`
-- Vue `3.5.43`
-- vue-router `5.3.1`
-- Electron `44.4.5`
-- electron-builder `26.17.0`
-- Node `24.14.1+`
-- pnpm `12.8.1`
+- App version `3.2.1`
+- Quasar `2.36.0`
+- `@quasar/app-vite` `3.10.4`
+- Vue `3.5.47`
+- vue-router `5.7.1`
+- Electron `44.12.2`
+- electron-builder `26.18.0`
+- Node `24.15.0+` within Node 24, or Node `26+`
+- pnpm `12.29.0`
 
 Electron runtime dependencies live in `src-electron/package.json`, while renderer dependencies live in the root `package.json`. This mirrors the current Quasar app-vite Electron setup and keeps packaged Electron dependencies separate from the browser app.
 
@@ -60,7 +60,13 @@ result crosses IPC.
 
 ## Install
 
+Use the Node version listed above and enable Corepack so pnpm uses the version
+recorded in `package.json`. Global tools are installed separately for each nvm
+Node version; when switching versions, reinstall them or enable their Corepack
+shims under the new Node installation.
+
 ```bash
+corepack enable
 pnpm install
 pnpm electron:install
 ```

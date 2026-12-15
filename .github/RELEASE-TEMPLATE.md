@@ -34,16 +34,18 @@ Short user-facing summary of what changed for Electron Quasar File Explorer user
 
 ## Compatibility
 
-- Node.js: `>=24.14.1`
+- Node.js: `^24.15.0 || >=26.0.0`
 - pnpm: `>=11.5.0`
-- Quasar: `2.34.0`
-- Quasar App Vite target: `@quasar/app-vite@3.10.1`
-- Electron packaged runtime: `44.4.5`
+- Quasar: `2.36.0`
+- Quasar App Vite target: `@quasar/app-vite@3.10.4`
+- Electron packaged runtime: `44.12.2`
 - Operating systems: Linux AppImage, macOS default target, Windows NSIS
 
 ## Installation
 
-Download the build artifact for your platform from this release.
+This repository does not automatically attach application binaries to releases.
+Check out the release tag, install both dependency trees, and run `pnpm build`
+to create the package for your platform under `dist/electron`.
 
 ## Documentation
 
